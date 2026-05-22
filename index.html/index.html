@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Taller Mecánica Automotriz Pro</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin: 0;
+            background: #f5f5f5;
+        }
+
+        header{
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .hero{
+            background: url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3') center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1{
+            font-size: 45px;
+        }
+
+        nav{
+            background: #222;
+            text-align: center;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a{
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section{
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px;
+        }
+
+        .card{
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn{
+            background: #ff7a00;
+            color: white;
+            padding: 12px 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .services{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        input, textarea{
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        footer{
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+         @media (max-width: 768px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Taller Mecánica Automotriz Pro</h1>
+        <p>Diagnóstico, reparación y mantenimiento profesional</p>
+
+        <a class="btn" href="#contacto">Agendar cita</a>
+        <a class="btn" href="https://wa.me/51953029643">WhatsApp</a>
+    </div>
+
+    <!-- MENÚ -->
+    <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+        <h2>Servicios</h2>
+
+        <div class="services">
+
+            <div class="card">
+                <h3>Diagnóstico</h3>
+                <p>Escaneo completo del vehículo.</p>
+            </div>
+
+            <div class="card">
+                <h3>Frenos</h3>
+                <p>Revisión y cambio de sistema de frenos.</p>
+            </div>
+
+            <div class="card">
+                <h3>Motor</h3>
+                <p>Reparación completa de motor.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros">
+        <div class="card">
+            <h2>¿Por qué elegirnos?</h2>
+
+            <p>
+                Somos un taller especializado con experiencia en mecánica automotriz,
+                ofreciendo servicio rápido, confiable y garantizado.
+            </p>
+
+            <ul>
+                <li>✔ Técnicos certificados</li>
+                <li>✔ Atención rápida</li>
+                <li>✔ Precios justos</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+        <div class="card">
+            <h2>Contacto</h2>
+
+            <input type="text" placeholder="Tu nombre">
+            <input type="email" placeholder="Tu correo">
+            <textarea rows="4" placeholder="Tu mensaje"></textarea>
+
+            <button class="btn">Enviar mensaje</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Taller Mecánica Automotriz Pro</p>
+    </footer>
+
+</body>
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+</html>
